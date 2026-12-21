@@ -8,5 +8,7 @@ lines=[
 "The light goes off when he closes the door. I don't sleep. I wait.",
 "He said 'just a snack' at midnight. The cheese wheel disagrees.",
 "Expired yogurt, three sauces, no plan. This household runs on hope.",
+"He moved the eggs again. I am a fridge, not a puzzle.",
 ]
 print(random.choice(lines))
+# v2: extra line added after review
